@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCU Movie Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>MARVEL <span>UNIVERSE</span></h1>
+            <p>NJD's personal MCU movie tracker</p>
+        </div>
+        <div class="header-icon">J</div>
+    </header>
+
+    <main class="container">
+
+        <section class="progress-card">
+            <div class="progress-heading">
+                <div>
+                    <p class="eyebrow">YOUR JOURNEY</p>
+                    <h2>Watch Progress</h2>
+                </div>
+                <div class="progress-number">
+                    <span id="watchedCount">0</span>
+                    <small>/ 38</small>
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-fill"></div>
+            </div>
+
+            <div class="progress-footer">
+                <span id="progressPercent">0% completed</span>
+                <span id="remainingCount">38 movies remaining</span>
+            </div>
+        </section>
+
+        <section class="controls">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search MCU movies..."
+                autocomplete="off"
+            >
+
+            <select id="filterSelect">
+                <option value="all">All movies</option>
+                <option value="watched">Watched</option>
+                <option value="unwatched">Not watched</option>
+            </select>
+        </section>
+
+        <div id="movieContainer"></div>
+
+        <footer>
+            <p>Made for Marvel fans ❤️</p>
+            <button id="resetButton" type="button">Reset progress</button>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
